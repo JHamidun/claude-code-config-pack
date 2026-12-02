@@ -93,7 +93,7 @@ def main():
     ap.add_argument("--url", default="about:blank", help="стартовый URL")
     ap.add_argument("--headless", action="store_true", help="без окна (RuTube палит — НЕ использовать для него)")
     ap.add_argument("--channel", default=None, help="channel браузера, напр. chrome (реальный Chrome вместо Chromium)")
-    ap.add_argument("--proxy", default=None, help="прокси для браузера, напр. socks5://127.0.0.1:1085 (гео-мост, канал агента не трогает)")
+    ap.add_argument("--proxy", default=None, help="прокси для браузера, напр. socks5://<proxy-host>:<port> (гео-мост, канал агента не трогает)")
     ap.add_argument("--idle-timeout", type=int, default=BROWSER_IDLE_SEC, help="сек простоя до закрытия браузера (0 = никогда)")
     ap.add_argument("--session-timeout", type=int, default=SESSION_IDLE_SEC, help="сек простоя до выхода daemon (0 = никогда)")
     ap.add_argument("--tab-idle", type=int, default=TAB_IDLE_SEC, help="сек простоя до закрытия лишних вкладок (0 = никогда)")

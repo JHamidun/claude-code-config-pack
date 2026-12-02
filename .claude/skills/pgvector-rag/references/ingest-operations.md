@@ -7,7 +7,7 @@
 
 | Платформа | Speed (512-token чанки) | Полный корпус ~2-3M чанков |
 |---|---|---|
-| RTX 4090 Laptop (Qwen3-0.6B) | **~9 chunks/s** | ~24h business + ~36h all |
+| Consumer 16 GB GPU (e.g., RTX 4090) (Qwen3-0.6B) | **~9 chunks/s** | ~24h business + ~36h all |
 | VPS без GPU (6 vCPU, Qwen3-0.6B) | **0.3-1 chunk/s** | **~26 дней** — НЕ ГОДИТСЯ для bulk |
 | OpenAI 3-large (rate-limited) | ~rate limit | ~3h, но ~$122 |
 

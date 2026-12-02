@@ -13,10 +13,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import accept  # noqa: E402
 
-OLD = ("На сегодняшний день наша платформа является удобным решением для 15 009 клиентов. "
+OLD = ("На сегодняшний день наша платформа является удобным решением для 12 450 клиентов. "
        "Подробности по ссылке https://example.com/a?x=1 и в письме {NAME}. "
        "Один из клиентов сказал: «это сэкономило нам неделю работы».")
-NEW = ("Наша платформа — удобное решение для 15 009 клиентов. "
+NEW = ("Наша платформа — удобное решение для 12 450 клиентов. "
        "Подробности по ссылке https://example.com/a?x=1 и в письме {NAME}. "
        "Один из клиентов сказал: «это сэкономило нам неделю работы».")
 
@@ -32,7 +32,7 @@ class Preserved(unittest.TestCase):
         self.assertEqual(reasons, [])
 
     def test_number_lost_or_added(self):
-        self.assertTrue(any("числа" in r for r in verdict(OLD, NEW.replace("15 009", "15 000"))[0]))
+        self.assertTrue(any("числа" in r for r in verdict(OLD, NEW.replace("12 450", "12 000"))[0]))
         self.assertTrue(any("числа" in r for r in verdict(OLD, NEW + " Уже 3 года.")[0]))
 
     def test_number_spelling_is_not_a_change(self):
